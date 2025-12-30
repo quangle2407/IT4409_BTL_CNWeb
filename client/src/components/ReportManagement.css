@@ -1,0 +1,72 @@
+.report-management {
+  max-width: 1400px;
+}
+
+.date-filter {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+  align-items: flex-start;
+}
+
+.date-filter .form-group {
+  margin-bottom: 0;
+}
+
+.revenue-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.summary-item {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.summary-item h3 {
+  margin: 0 0 10px 0;
+  font-size: 14px;
+  color: #666;
+  font-weight: normal;
+}
+
+.summary-item .amount {
+  margin: 0;
+  font-size: 24px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.report-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.transaction-badge {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.transaction-badge.import {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.transaction-badge.export {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.transaction-badge.adjustment {
+  background-color: #fff3cd;
+  color: #856404;
+}
+
