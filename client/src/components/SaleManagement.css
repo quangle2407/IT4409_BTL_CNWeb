@@ -1,0 +1,96 @@
+.sale-management {
+  max-width: 1400px;
+}
+
+.sale-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.product-search-section,
+.invoice-list-section {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.product-list {
+  max-height: 500px;
+  overflow-y: auto;
+  margin-top: 15px;
+}
+
+.product-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+
+.product-info h4 {
+  margin: 0 0 5px 0;
+  color: #333;
+}
+
+.product-info p {
+  margin: 3px 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.invoice-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.customer-section,
+.cart-section {
+  padding: 15px;
+  background: #f8f9fa;
+  border-radius: 4px;
+}
+
+.cart-section h3,
+.customer-section h3 {
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.cart-total,
+.invoice-total {
+  text-align: right;
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 2px solid #ddd;
+  font-size: 18px;
+}
+
+.large-modal {
+  max-width: 900px;
+  width: 95%;
+}
+
+.invoice-detail {
+  margin-top: 20px;
+}
+
+.invoice-detail p {
+  margin: 10px 0;
+}
+
+@media (max-width: 1200px) {
+  .sale-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .invoice-form {
+    grid-template-columns: 1fr;
+  }
+}
+
